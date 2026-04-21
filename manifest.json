@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Translater",
+  "version": "1.0.0",
+  "description": "Double-click any word to translate it. Save words to your personal notes.",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "<all_urls>",
+    "https://translate.googleapis.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Translater"
+  },
+  "options_page": "notes.html"
+}

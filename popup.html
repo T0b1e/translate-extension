@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Translater</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+
+  <!-- ── Brand + Toggle ─────────────────────── -->
+  <div class="brand-row">
+    <div class="brand">
+      <div class="brand-icon">🌐</div>
+      <h2>Translater</h2>
+    </div>
+    <label class="toggle" title="Enable / Disable">
+      <input type="checkbox" id="enabledToggle" checked />
+      <span class="toggle-track">
+        <span class="toggle-thumb"></span>
+      </span>
+    </label>
+  </div>
+
+  <div id="mainContent">
+    <!-- ── Language Settings ───────────────── -->
+    <div class="section">
+      <label for="sourceLang">From</label>
+      <select id="sourceLang">
+        <option value="auto">Auto-detect</option>
+        <option value="en">English</option>
+        <option value="th">Thai</option>
+        <option value="ja">Japanese</option>
+        <option value="zh">Chinese</option>
+        <option value="ko">Korean</option>
+      </select>
+    </div>
+
+    <div class="section">
+      <label for="targetLang">To</label>
+      <select id="targetLang">
+        <option value="th">Thai</option>
+        <option value="en">English</option>
+        <option value="ja">Japanese</option>
+        <option value="zh">Chinese</option>
+        <option value="ko">Korean</option>
+      </select>
+    </div>
+
+    <button id="saveBtn">Save Settings</button>
+    <p id="status"></p>
+
+    <!-- ── Recent Words ────────────────────── -->
+    <div class="divider"></div>
+
+    <div class="recent-header">
+      <span class="recent-title">Recent Words</span>
+      <a href="notes.html" target="_blank" class="see-all-link">See all →</a>
+    </div>
+
+    <ul id="recentList">
+      <!-- filled by popup.js -->
+    </ul>
+    <p id="noWords">No saved words yet.</p>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
